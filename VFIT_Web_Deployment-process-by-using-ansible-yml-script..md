@@ -15,7 +15,8 @@ Keys should be stored in `**/home/user/.ssh**`
 * Place the `RTC-Build` server public key in all the `Web-Deployment` servers in `/home/user/.ssh/``authorized` keys
 
 ###Steps to run the ansible_deployment yml script
-1. Un tar the file in build server and place the required .ear file and .txt file in the Build server source path.
-2. 
+1. Untar the file in the build server and place the required `.ear` file and `.txt` file in the Build server source path.
+2. `web_deployment_final_deskspace2.yml` This script will take the backup of existing .ear and .txt files in one of the servers and place the new .ear and .txt files to the required deployment server.
+
 
 
